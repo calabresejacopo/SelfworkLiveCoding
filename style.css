@@ -1,0 +1,165 @@
+*{
+    font-family: "Montserrat", sans-serif;;
+}
+.bg-1{
+    background-image: url(./media/bg-1.jpg);
+   
+}
+.logo-aulab{
+    height: 50px;
+    margin-top: 10vh;
+}
+.h1{
+    font-size: 3.5rem;
+    font-family: "Montserrat", sans-serif;
+}
+.calendar{
+    color: yellow;
+}
+.data{
+    font-size: 3.5vh;
+    margin-left: 60px; 
+    margin-top: -7vh;
+}
+.ora{
+    margin-left: 60px;
+}
+
+.iscrizione{
+    color: yellow;
+    margin-bottom: 15vh;
+    
+}
+.game-arcade{
+    height: 60vh;
+    width: 50vh;
+    margin-top: 10vh;
+}
+.sfondo-2{
+    background-color: rgb(27, 21, 64);
+}
+.videogame{
+    height: 45vh;
+    width: 40vh;
+}
+.h2{
+    font-size: 2.5rem;
+}
+.bg-2{
+    background-image: url(./media/bg-2.jpg);
+}
+.sfondo-3{
+    background-color: rgb(27, 21, 64);
+}
+.h3{
+    margin-top: 18vh;
+    color: yellow;
+    font-size: 2.5rem;
+}
+.logo-aulab-futur{
+    margin-top: 10vh;
+    height: 40vh;
+    margin-bottom: 10vh;
+}
+.parag{
+    font-size: 1.4rem;
+}
+.bg-3{
+    background-image: url(./media/bg-3.jpg);
+}
+.h4{
+    font-size: 2.5rem;
+    color: yellow;
+}
+.parag-2{
+    margin-top: 10vh;
+}
+.img-marco{
+    height: 70vh;
+    margin-top: 7vh;
+    margin-bottom: 10vh;
+}
+.parag-3{
+    font-size: 1.5rem;
+}
+
+.form-container {
+  background-color:  rgb(3, 3, 44);
+  padding: 40px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  margin-bottom: -100px;
+  z-index: 3;
+}
+
+.form-container h2 {
+  font-weight: 7rem;
+}
+
+.calendar-2 {
+  display: flex;
+  align-items: center;
+  margin-left: 2px;
+  margin-top: 25px;
+}
+
+.calendar-icon {
+  background-color:yellow;
+  border-radius: 50%;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 28px;
+}
+
+label {
+  margin-top: 15px;
+  color: blueviolet;
+  font-size: 14px;
+}
+
+.form-control {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid blueviolet;
+  border-radius: 0;
+  color: white;
+}
+
+.submit-btn {
+  margin-top: 30px;
+  width: 100%;
+  background-color: yellow;
+  color: black;
+  font-weight: 600;
+  padding: 12px;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media screen and (max-width: 768px)
+{
+    .form-container{
+        padding: 60px;
+        width: 500px;
+        margin-bottom: -40px;
+    }
+    .game-arcade{
+        margin-left: 3.5vh;
+    }
+    .h3{
+        margin-top: 5vh;
+    }
+    .footer{
+        font-size: 0.7rem !important;
+    }
+}
